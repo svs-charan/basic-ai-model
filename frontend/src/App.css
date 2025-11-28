@@ -57,6 +57,7 @@ body,html,#root { height:100%; margin:0; font-family: Inter, Roboto, Arial, sans
   flex-direction:column;
   box-shadow: 0 4px 14px rgba(12,18,30,0.06);
   transform: translateX(-80px);
+  font-family: "Times New Roman", serif;
 }
 
 /* header */
